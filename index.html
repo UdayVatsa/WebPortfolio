@@ -3,75 +3,142 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Your Name — Portfolio</title>
-  <meta name="description" content="Portfolio of Your Name" />
+  <title>Uday Vatsa — Portfolio</title>
+  <meta name="description" content="Uday Vatsa — Student at Vellore Institute of Technology. President, Open Source Community : VIT-AP." />
   <style>
-    /* Simple CSS, one file for speed */
     :root{--maxw:900px;--accent:#0b74de}
     *{box-sizing:border-box}
-    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;color:#111;line-height:1.45}
-    .wrap{max-width:var(--maxw);margin:28px auto;padding:20px}
-    header{display:flex;align-items:center;gap:16px}
-    .avatar{width:84px;height:84px;border-radius:12px;background:#ddd;display:flex;align-items:center;justify-content:center;font-weight:700;color:#666}
-    h1{margin:0;font-size:1.6rem}
-    p.lead{margin:6px 0 18px;color:#333}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;color:#111;line-height:1.5;background:#fff}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:22px}
+    header{display:flex;align-items:center;gap:18px}
+    .avatar{width:88px;height:88px;border-radius:12px;background:#e6eefb;display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--accent);font-size:20px}
+    h1{margin:0;font-size:1.7rem}
+    .muted{color:#555}
+    .lead{margin:6px 0 10px;font-size:1rem;color:#222}
     nav{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
-    a.btn{padding:8px 12px;border-radius:8px;text-decoration:none;border:1px solid #e6e6e6;background:linear-gradient(#fff,#fafafa);color:#000;font-weight:600}
-    section{margin-top:22px;padding-top:8px;border-top:1px dashed #eee}
-    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
-    .card{padding:12px;border-radius:10px;border:1px solid #eee;background:#fff;box-shadow:0 1px 4px rgba(10,10,10,0.03)}
-    footer{margin-top:26px;color:#666;font-size:0.9rem}
-    .contact-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
-    @media (max-width:520px){header{flex-direction:row;align-items:flex-start}.avatar{width:64px;height:64px}}
+    a.btn{padding:7px 12px;border-radius:8px;text-decoration:none;border:1px solid #e6e6e6;background:linear-gradient(#fff,#fafafa);color:#000;font-weight:600}
+    section{margin-top:22px;padding-top:10px;border-top:1px solid #eee}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    .card{padding:14px;border-radius:10px;border:1px solid #eee;background:#fff;box-shadow:0 1px 6px rgba(10,10,10,0.03)}
+    .list{margin:0;padding:0;list-style:none}
+    .job{margin-bottom:12px}
+    .job h3{margin:0;font-size:1rem}
+    .job .meta{font-size:0.92rem;color:#555}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .chip{padding:6px 8px;border-radius:999px;border:1px solid #e6e6e6;font-size:0.9rem;background:#f8f9fb}
+    footer{margin-top:22px;color:#666;font-size:0.9rem}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
   <div class="wrap">
     <header>
-      <div class="avatar">YN</div>
+      <div class="avatar">UV</div>
       <div>
-        <h1>Your Name</h1>
-        <p class="lead">Student • Web beginner • Building things that matter. Looking for internships & collabs.</p>
+        <h1>Uday Vatsa</h1>
+        <div class="lead">Student at Vellore Institute of Technology — 3rd year. President (Probation) at Open Source Community : VIT-AP. Interested in web development, open-source, and event/club leadership.</div>
+        <div class="muted">Andhra Pradesh / Delhi · <a href="https://www.linkedin.com/in/uday-vatsa-8a2873372/" target="_blank" rel="noreferrer">LinkedIn</a> · <a href="https://github.com/UdayVatsa" target="_blank" rel="noreferrer">GitHub</a></div>
         <nav>
-          <a class="btn" href="#projects">Projects</a>
-          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#experience">Experience</a>
+          <a class="btn" href="#education">Education</a>
           <a class="btn" href="#contact">Contact</a>
         </nav>
       </div>
     </header>
 
-    <section id="projects">
-      <h2>Selected Projects</h2>
-      <div class="projects">
-        <div class="card">
-          <h3>Project One</h3>
-          <p>Short 1–2 line description. Tech: HTML, CSS.</p>
-          <a href="#" class="btn">View</a>
-        </div>
-        <div class="card">
-          <h3>Project Two</h3>
-          <p>Short 1–2 line description. Problem solved and your role.</p>
-          <a href="#" class="btn">View</a>
-        </div>
-      </div>
-    </section>
+    <section class="grid">
+      <div>
+        <section id="about" class="card">
+          <h2>About</h2>
+          <p class="muted">Third year of Computer Science, but the real fun? Leading ideas and events that make tech feel alive.</p>
+          <p>I started my journey with the Open Source Community as an editorial team member — writing captions, making event promotions engaging, and figuring out what makes people actually want to attend a tech session. Since then I've grown into editorial leadership and club operations: organizing events, coordinating hackathons, running podcasts, and building processes that combine tech and creativity.</p>
+        </section>
 
-    <section id="about">
-      <h2>About</h2>
-      <p>Write 2–4 lines about yourself: your studies, what you like to build, and what you want to learn. Example: "I am a 2nd-year computer science student interested in web development and algorithms."</p>
-    </section>
+        <section id="experience" class="card" style="margin-top:14px">
+          <h2>Experience</h2>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>If you want to contact me: email@example.com</p>
-      <div class="contact-list">
-        <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noreferrer">GitHub</a>
-        <a class="btn" href="https://linkedin.com/in/yourprofile" target="_blank" rel="noreferrer">LinkedIn</a>
+          <div class="job">
+            <h3>President (Probation)</h3>
+            <div class="meta">Open Source Community : VIT-AP — Aug 2025 - Oct 2025 (3 mos) — Andhra Pradesh, India</div>
+            <p>Overseeing club operations, hackathon coordination, team management, and building new ideas that mix tech with creativity.</p>
+          </div>
+
+          <div class="job">
+            <h3>President (Probation)</h3>
+            <div class="meta">Open Source Community : VIT-AP — Apr 2025 - Aug 2025 (5 mos) — Part-time</div>
+            <p>Leading club activities and helping scale events and programs while transitioning into full leadership responsibilities.</p>
+          </div>
+
+          <div class="job">
+            <h3>Editorial Lead</h3>
+            <div class="meta">Open Source Community : VIT-AP — Feb 2025 - Apr 2025 (3 mos)</div>
+            <p>Led the editorial team: managed content strategy, supervised posts, collaborated with design to ensure clarity and creativity in campaigns.</p>
+          </div>
+
+          <div class="job">
+            <h3>Editorial Team Member</h3>
+            <div class="meta">Open Source Community : VIT-AP — Oct 2024 - Feb 2025 (5 mos)</div>
+            <p>Focused on content creation and writing event captions to promote events creatively across platforms.</p>
+          </div>
+        </section>
+
+        <section id="education" class="card" style="margin-top:14px">
+          <h2>Education</h2>
+          <div class="job">
+            <h3>Bachelor of Technology (BTech), Computer Science</h3>
+            <div class="meta">Vellore Institute of Technology — Sep 2023 – May 2027</div>
+            <p class="muted">Activities: Open Source Community — Editorial Team Member (2024), Editorial Lead (2025), President (Probation – 2025).</p>
+          </div>
+        </section>
+
+        <section id="projects" class="card" style="margin-top:14px">
+          <h2>Selected Projects</h2>
+          <ul class="list">
+            <li style="margin-bottom:10px">
+              <strong>Portfolio (this site)</strong><br>
+              A simple, responsive static portfolio built with plain HTML and CSS and deployed to GitHub Pages.
+            </li>
+            <li>
+              <strong>Other project</strong><br>
+              Short description placeholder — replace with a real project (problem, tech used, your role).
+            </li>
+          </ul>
+        </section>
       </div>
+
+      <aside>
+        <div class="card">
+          <h3>Contact</h3>
+          <p class="muted">Email: <a href="mailto:email@example.com">email@example.com</a> — change this in the file to your preferred contact.</p>
+          <div style="margin-top:10px">
+            <a class="btn" href="https://github.com/UdayVatsa" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/uday-vatsa-8a2873372/" target="_blank" rel="noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Skills</h3>
+          <div class="skills">
+            <span class="chip">Team Leadership</span>
+            <span class="chip">Content & Editorial</span>
+            <span class="chip">Event Coordination</span>
+            <span class="chip">Creativity & Communications</span>
+            <span class="chip">Web Development (HTML/CSS)</span>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h3>Quick Links</h3>
+          <ul class="list" style="padding-left:14px">
+            <li><a href="https://udayvatsa.github.io/WebPortfolio/" target="_blank" rel="noreferrer">Live site</a></li>
+            <li><a href="https://www.linkedin.com/in/uday-vatsa-8a2873372/" target="_blank" rel="noreferrer">LinkedIn profile</a></li>
+          </ul>
+        </div>
+      </aside>
     </section>
 
     <footer>
-      <small>© Your Name — Built with plain HTML/CSS • Last updated: <span id="d">2025-12-11</span></small>
+      <small>© Uday Vatsa — Built with plain HTML/CSS • Last updated: 2025-12-11</small>
     </footer>
   </div>
 </body>
