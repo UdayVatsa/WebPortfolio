@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name" />
+  <style>
+    /* Simple CSS, one file for speed */
+    :root{--maxw:900px;--accent:#0b74de}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;color:#111;line-height:1.45}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;gap:16px}
+    .avatar{width:84px;height:84px;border-radius:12px;background:#ddd;display:flex;align-items:center;justify-content:center;font-weight:700;color:#666}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{margin:6px 0 18px;color:#333}
+    nav{margin-top:12px;display:flex;gap:10px;flex-wrap:wrap}
+    a.btn{padding:8px 12px;border-radius:8px;text-decoration:none;border:1px solid #e6e6e6;background:linear-gradient(#fff,#fafafa);color:#000;font-weight:600}
+    section{margin-top:22px;padding-top:8px;border-top:1px dashed #eee}
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+    .card{padding:12px;border-radius:10px;border:1px solid #eee;background:#fff;box-shadow:0 1px 4px rgba(10,10,10,0.03)}
+    footer{margin-top:26px;color:#666;font-size:0.9rem}
+    .contact-list{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    @media (max-width:520px){header{flex-direction:row;align-items:flex-start}.avatar{width:64px;height:64px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="avatar">YN</div>
+      <div>
+        <h1>Your Name</h1>
+        <p class="lead">Student • Web beginner • Building things that matter. Looking for internships & collabs.</p>
+        <nav>
+          <a class="btn" href="#projects">Projects</a>
+          <a class="btn" href="#about">About</a>
+          <a class="btn" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Project One</h3>
+          <p>Short 1–2 line description. Tech: HTML, CSS.</p>
+          <a href="#" class="btn">View</a>
+        </div>
+        <div class="card">
+          <h3>Project Two</h3>
+          <p>Short 1–2 line description. Problem solved and your role.</p>
+          <a href="#" class="btn">View</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>Write 2–4 lines about yourself: your studies, what you like to build, and what you want to learn. Example: "I am a 2nd-year computer science student interested in web development and algorithms."</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>If you want to contact me: email@example.com</p>
+      <div class="contact-list">
+        <a class="btn" href="https://github.com/yourusername" target="_blank" rel="noreferrer">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/yourprofile" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </section>
+
+    <footer>
+      <small>© Your Name — Built with plain HTML/CSS • Last updated: <span id="d">2025-12-11</span></small>
+    </footer>
+  </div>
+</body>
+</html>
